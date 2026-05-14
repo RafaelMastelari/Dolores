@@ -126,7 +126,7 @@ body {
 .hero {
   position: relative;
   background: linear-gradient(135deg, var(--secondary) 0%, var(--white) 100%);
-  padding: 8rem 0 6rem;
+  padding: 4rem 0 4rem;
   overflow: hidden;
 }
 
